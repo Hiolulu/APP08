@@ -1,0 +1,8 @@
+{
+  "name": "信院论坛 (Xinyuan Forum)",
+  "description": "A comprehensive campus community app featuring social feeds, forums, chat, and academic tools with an iOS-style aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
